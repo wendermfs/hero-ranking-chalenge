@@ -88,7 +88,7 @@ Neste projeto foram praticados:
 
 # 👨‍💻 Autor
 
-Desenvolvido por José.
+Desenvolvido por Wender.
 
 # 🇺🇸 English
 
@@ -178,4 +178,4 @@ In this project I practiced:
 
 # 👨‍💻 Author
 
-Developed by José.
+Developed by Wender
